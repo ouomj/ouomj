@@ -2,7 +2,7 @@
   <img src="./assets/workshop.gif" width="100%" alt="Mjj's Workshop · @ouomj 的像素工坊。夜幕降临，橘猫趴在一台会眨眼的老电视上。">
 </p>
 
-<h3 align="center">嗨，我是 Mjj！</h3>
+<h3 align="center">Mjj！</h3>
 <p align="center">
   <img src="./assets/hearts.png" width="56" alt=""> &nbsp; <b>保持好奇，慢慢升级。</b>
 </p>
@@ -32,7 +32,7 @@
 
 <h3><img src="./assets/player.png" width="35" alt=""> &nbsp;<a href="https://github.com/ouomj/my_tvbox">my_tvbox</a> · 本地包整合</h3>
 
-我把 TVBox 和影视仓的多条线路整合成一个本地包，放在闲置服务器上加速访问。在盒子里填好配置地址，之后刷新就能拿到更新。
+我把 TVBox 和影视仓的多条线路整合成一个本地包，放在闲置服务器上加速访问。在盒子里填好配置地址，之后刷新就能拿到更新。目前由ai自动更新线路
 
 <h3><img src="./assets/document.png" width="35" alt=""> &nbsp;<a href="https://github.com/ouomj/word_unprotection_tool">Word 文档保护解除工具</a></h3>
 
